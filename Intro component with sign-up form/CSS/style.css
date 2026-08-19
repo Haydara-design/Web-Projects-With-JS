@@ -1,0 +1,201 @@
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+}
+
+h1 {
+    color: white;
+    font-size: 48px;
+}
+
+p {
+    color: white;
+    line-height: 1.5;
+}
+
+span {
+    font-weight: bold;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: hsl(0, 100%, 74%);
+    font-weight: 900;
+}
+
+.container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    justify-content: center;
+    align-items: center;
+    background-image: url(../images/bg-intro-desktop.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: hsl(0, 100%, 74%);
+}
+
+.left,
+.right {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.text {
+    margin: auto;
+    padding-left: 20px;
+    max-width: 450px;
+}
+
+.up {
+    background-color: hsl(248, 32%, 49%);
+    color: hsl(246, 25%, 77%);
+    width: 450px;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: 1px 5px 20px 0 hsl(249, 10%, 26%, 0.5);
+    transition: 0.4s;
+}
+
+.left-cont {
+    background-color: white;
+    padding: 30px;
+    border-radius: 5px;
+    width: 450px;
+    box-shadow: 1px 5px 20px 0 hsl(249, 10%, 26%, 0.5);
+}
+
+input {
+    display: block;
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border-color: hsl(246, 25%, 77%, 0.2);
+}
+
+input:focus {
+    outline-color: hsl(249, 10%, 26%, 0.5);
+}
+
+[type="submit"] {
+    background-color: hsl(154, 59%, 51%);
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: 1px 5px 20px 0 hsl(249, 10%, 26%, 0.5);
+    transition: 0.4s;
+}
+
+.left-cont p {
+    color: hsl(246, 25%, 77%);
+    text-align: center;
+    font-size: 10px;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+button:active {
+    transform: scale(1);
+}
+
+/* Classes For JS */
+.empty{
+    background-image: url(../images/icon-error.svg);
+    background-repeat: no-repeat;
+    background-position: right 20px center ;
+    margin-bottom: 3px !important;
+}
+.error-msg{
+    
+    color: hsl(0, 100%, 74%) !important;
+    text-align: left !important;
+    margin-top: 3px !important;
+    padding-left: 3px;
+}
+.no-background{
+    background-image: none;
+}
+.appear{
+    animation: appearing 2s forwards;
+}
+@keyframes appearing {
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+.fade{
+    animation: fadding 0.4s forwards;
+}
+@keyframes fadding {
+    0%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+    }
+}
+@media (max-width: 375px) {
+    body{
+        background-image: url('../images/bg-intro-mobile.png');
+        background-size: cover;
+    }
+    .container {
+        background-image: none;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .text {
+        padding: 0px 10px;
+        max-width: 300px;
+    }
+
+    h1 {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .text p {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .left-cont,
+    button {
+        max-width: 325px;
+    }
+
+    .left-cont {
+        padding: 15px;
+    }
+
+    .up {
+        padding: 15px 20%;
+    }
+}

@@ -1,0 +1,113 @@
+*{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(216, 12%, 8%);
+}
+h3{
+    color: white;
+}
+p{
+    color: hsl(217, 12%, 63%);
+}
+.container{
+    background-image: linear-gradient(to bottom,hsl(213, 19%, 18%), hsl(216, 12%, 12%));
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 20px;
+    padding: 30px;
+    width: 380px;
+    opacity: 1;
+    transition: 0.4s;
+}
+.hidden{
+    opacity: 0;
+    transform: translate(-50%,-50%) translateY(-100px);
+    visibility: hidden;
+    transition: 0.3s ease;
+}
+.image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: hsl(217, 12%, 18%);
+}
+ul{
+    list-style: none;
+    margin: 20px 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul li{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: hsl(217, 12%, 18%);
+    color: hsl(36, 20%, 95%);
+    transition: 0.3s;
+    cursor: pointer;
+    font-weight: bold;
+}
+.show{
+    background-color: hsl(36, 20%, 95%);
+    color:  hsl(217, 12%, 18%);
+}
+li:hover{
+    background-color: hsl(25, 97%, 53%);
+}
+button{
+    border: none;
+    outline: none;
+    padding: 10px;
+    width: 100%;
+    background-color: hsl(25, 97%, 53%);
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+button:hover{
+    background-color: white;
+}
+button:active{
+    transform: translateY(5px);
+    background-color: hsl(25, 97%, 53%);
+}
+
+.special{
+    padding: 10px 20px;
+    border-radius: 15px;
+    color: hsl(25, 97%, 53%);
+    background-color: hsl(217, 12%, 18%);
+}
+.center{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.anime{
+    animation: fade 500ms forwards;
+}
+@keyframes fade {
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}

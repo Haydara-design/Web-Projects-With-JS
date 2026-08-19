@@ -1,0 +1,72 @@
+*{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Work San',sans-serif;
+}
+h1{
+    font-size: 40px;
+    color: hsl(292, 42%, 14%);
+}
+.container{
+    background-color: hsl(275, 100%, 97%);
+    height: 100vb;
+    background-image: url('../images/background-pattern-desktop.svg');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    
+}
+.container .front{
+    width: 460px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 2px 10px 20px 7px hsl(292deg 42% 14% / 18%);
+}
+.front div{
+    display: flex;
+}
+.ques{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ques p{
+    color: hsl(292, 42%, 14%);
+    font-weight: 600;
+}
+.ques img{
+    cursor: pointer;
+}
+.ques p:hover{
+    color: hsl(280.92deg 82.98% 53.92%);
+    cursor: pointer;
+}
+.text{
+    max-height: 0px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+.text.show{
+    max-height: 90px;
+}
+.text p{
+    color: hsl(292, 16%, 49%,0.5);
+    
+}
+@media (max-width: 375px) {
+    .container{
+        background-image: url(../images/background-pattern-mobile.svg);
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+    .container .front {
+        width: 90%;
+    }
+}
